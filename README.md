@@ -232,4 +232,4 @@ Access it locally at `http://localhost:8000/api/docs/`.
 
 ![ChurnGuard API Swagger UI](docs/api-docs.png)
 
-*To display the screenshot, save your captured Swagger UI image as `api-docs.png` inside the repository's `docs/` directory.*
+
