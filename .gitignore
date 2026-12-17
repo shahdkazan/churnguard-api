@@ -1,0 +1,21 @@
+
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Local database
+db.sqlite3
+
+# Dataset and data files
+data/
+
+# Collected static files
+staticfiles/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
